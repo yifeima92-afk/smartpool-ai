@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartPool AI · Group Purchasing</title>
+<link rel="stylesheet" href="./workspace.css">
+</head>
+<body>
+<header class="preview"><strong>SmartPool prototype</strong><div class="toggle" aria-label="Preview layout"><button data-view="auto" aria-pressed="true">Auto</button><button data-view="desktop" aria-pressed="false">Desktop</button><button data-view="phone" aria-pressed="false">Mobile</button></div></header>
+<div class="app" id="app" data-view="auto">
+<aside class="sidebar"><div class="brand"><span class="mark">S</span> SmartPool <b>AI</b></div><nav class="nav" aria-label="Desktop navigation"></nav><div class="account small">Malaysia · MYR<br>Buyer workspace</div></aside>
+<header class="top"><div class="brand"><span class="mark">S</span> SmartPool <b>AI</b></div><strong class="location">Malaysia</strong><div class="top-actions"><span class="demo">Demo workspace · MYR</span><button type="button" class="btn secondary account-entry" id="account-entry" data-action="nav" data-value="account">Log in / Sign up</button><button type="button" class="btn secondary help-entry" data-action="platform-chat" aria-haspopup="dialog" aria-label="Platform support">Help</button></div></header>
+<main id="main" class="main"></main>
+<footer class="bottom"><nav class="nav" aria-label="Mobile navigation"></nav></footer>
+</div>
+<dialog id="catalog-drawer" aria-labelledby="drawer-title"></dialog>
+<dialog id="chat-dialog" aria-labelledby="chat-title"></dialog>
+<script type="module" src="./workspace.js"></script>
+</body>
+</html>

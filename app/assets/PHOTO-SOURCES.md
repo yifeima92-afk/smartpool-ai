@@ -1,0 +1,17 @@
+# Demo photo sources
+
+- [hero](https://images.prismic.io/lantanacafe/aFnQ8Hfc4bHWio-J_StevenJoyce-JOS2025035D00015-02.jpg?auto=format%2Ccompress&fit=max&q=60&w=1200)
+- [bowls](https://www.capecup.co.za/web/image/product.image/864/image_1024/750%20ml%20Square%20Kraft%20Punched%20Bowl%20with%20Lid.webp?unique=9d65680)
+- [cups](https://public-media.packachange.com/cdn-cgi/image/width%3D448%2Cfit%3Dscale-down%2Cformat%3Dwebp%2Cslow-connection-quality%3D50/products/fabri-kal-kc16s-kal-clear-1618-oz-clear-pet-plastic-squat-cold-cup-1000case/images/fabri-kal-kc16s-kal-clear-1618-oz-clear-pet-plastic-squat-cold-cup-1000case-2-e989c88b.jpg)
+- [bags](https://natureware.co/cdn/shop/products/IMG_20210708_131745_800x.png?v=1626401730)
+- [paper-cups](https://kaicom.itembox.design/product/214/000000021466/000000021466-01-m.jpg?t=20250217163813)
+- [napkins](https://patekpackaging.com/cdn/shop/files/2-ply-paper-dinner-napkin_0c0aeda3-05ca-4b41-9853-cf97c203c05b.jpg?crop=center&height=1200&v=1706512929&width=1200)
+- [dish-liquid](https://down-my.img.susercontent.com/file/my-11134207-7rasi-m6m8h4ulbcx2b0)
+- [forks](https://dpack.com.au/cdn/shop/files/DUR3362_3cdc9e78-77e0-4cb9-aa3f-5a85ad22ea94.jpg?v=1770025167)
+- [foil](https://a.allegroimg.com/original/11cb17/7862a90f4c9b8ad80f0e01e20919/Gruba-folia-aluminiowa-gastronomiczna-spozywcza-45cm-13mik)
+- [gloves](https://greenredspares.com/cdn/shop/files/GlovesBox_1_1c53754f-560d-4091-98cf-5709d37443ee.webp?v=1710349554&width=640)
+- [coffee](https://down-my.img.susercontent.com/file/my-11134207-7qula-lj9qrz6z1p3abb)
+- [tea](https://down-my.img.susercontent.com/file/my-11134207-7rasm-m3wauy7g9m1me5)
+- [rice](https://jgut.jayagrocer.com/cdn/shop/files/173937-1-1.jpg?v=1738844706&width=640)
+- [floor-cleaner](https://down-my.img.susercontent.com/file/my-11134207-7rasj-m6m87mrlwtyacc)
+- [tape](https://www.bluesummitsupplies.com/cdn/shop/products/402_PackingTape_12pk_3.jpg?v=1591626663&width=640)
